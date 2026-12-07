@@ -1,0 +1,22 @@
+nav{
+    background-color: #2c1e16;
+    padding: 15px 25px;
+    color: white   
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+.hero{
+    background-color: #705141;
+    color: white;
+    padding: 80px 20px;
+}
+.btn-menu{
+    background-color: #f4dfba;
+    color: #2c1e16;
+    font-weight: 500;
+}
+.productos{
+    background-color: #f9f6f0;
+}
